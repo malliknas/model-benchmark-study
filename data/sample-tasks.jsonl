@@ -1,0 +1,3 @@
+{"id":"arithmetic-01","category":"arithmetic","prompt":"What is 7 plus 5? Return only the number.","expected":"12","scorer":"number","threshold":1}
+{"id":"fact-01","category":"factual","prompt":"What is the capital of France? Return only the city name.","expected":"Paris","scorer":"exact","threshold":1}
+{"id":"format-01","category":"instruction_following","prompt":"Return only the word dataset in lowercase.","expected":"dataset","scorer":"exact","threshold":1}
