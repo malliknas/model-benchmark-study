@@ -1,0 +1,41 @@
+{
+  "status": "proposed format; runner not implemented",
+  "datasets": ["data/sample-tasks.jsonl"],
+  "models": [
+    {
+      "label": "smollm2-135m",
+      "backend": "huggingface",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": null,
+      "device": "cpu",
+      "dtype": "float32"
+    },
+    {
+      "label": "qwen2.5-0.5b",
+      "backend": "huggingface",
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": null,
+      "device": "cpu",
+      "dtype": "float32"
+    },
+    {
+      "label": "api-model-to-select",
+      "backend": "openrouter",
+      "model": "provider/model-id",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "enabled": false
+    }
+  ],
+  "generation": {
+    "max_new_tokens": 64,
+    "temperature": 0,
+    "seed": 42
+  },
+  "trials": {
+    "repetitions": 3,
+    "warmup_requests": 1,
+    "timeout_seconds": 60,
+    "max_retries": 0
+  },
+  "cost_rates": null
+}
